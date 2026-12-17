@@ -13,40 +13,44 @@
         android:orientation="vertical">
 
         <TextView
-            android:id="@+id/textView"
-            android:textSize="20dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Podaj liczbe" />
-
-        <EditText
-            android:id="@+id/editTextText"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:ems="10"
-            android:inputType="text"
-            android:text="" />
-
-        <TextView
             android:id="@+id/textView2"
             android:layout_width="match_parent"
-            android:textSize="20dp"
             android:layout_height="wrap_content"
-            android:text="Podaj dokladnosc" />
+            android:text="POdaj liczbe" />
 
         <EditText
-            android:id="@+id/editTextText2"
+            android:id="@+id/editTextNumber"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:ems="10"
-            android:inputType="text"
-            android:text="" />
+            android:inputType="number" />
 
-        <Button
-            android:id="@+id/button"
+        <TextView
+            android:id="@+id/textView3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:text="Oblicz pierw." />
+            android:text="Dokladnosc" />
+
+        <EditText
+            android:id="@+id/editTextNumber2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="oblicz potege" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TextView" />
     </LinearLayout>
+
+
+
 </androidx.constraintlayout.widget.ConstraintLayout>
